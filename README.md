@@ -2,6 +2,14 @@
 
 A simple calculator built using HTML, CSS, and JavaScript.
 
+## Live Demo
+
+🔗 https://varshithasiliveru09.github.io/calculator-html-css-js/
+
+## Screenshot
+
+![Calculator Screenshot](images/calculator.png)
+
 ## Features
 
 - Addition (+)
@@ -9,25 +17,16 @@ A simple calculator built using HTML, CSS, and JavaScript.
 - Multiplication (*)
 - Division (/)
 - Modulus (%)
-- Decimal support
-- Clear button (C)
+- Decimal Support
+- Clear Button (C)
 - Backspace (⌫)
-- Error handling using try...catch
+- Error Handling using try...catch
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-
-## Project Structure
-
-```
-calculator/
-│── index.html
-│── styles.css
-│── script.js
-```
 
 ## Author
 
